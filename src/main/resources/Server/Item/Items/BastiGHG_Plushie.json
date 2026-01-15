@@ -1,0 +1,77 @@
+{
+  "TranslationProperties": {
+    "Name": "items.BastiGHG_Plushie.name",
+    "Description": "items.BastiGHG_Plushie.description"
+  },
+  "Id": "BastiGHG_Plushie",
+  "MaxStack": 20,
+  "Icon": "Icons/ItemsGenerated/BastiGHG_Plushie_Icon.png",
+  "Categories": [
+    "Furniture.Decorations"
+  ],
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/BastiGHG_Plushie/BastiGHG_Plushie.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/BastiGHG_Plushie/BastiGHG_Plushie.png",
+        "Weight": 1
+      }
+    ],
+    "State": {
+      "Id": "BastiGHG_Plushie",
+      "Definitions": {
+        "default": {},
+        "PatA": {
+          "CustomModelAnimation": "Blocks/BastiGHG_Plushie/BastiGHG_Plushie_Pat.blockyanim"
+        },
+        "PatB": {
+          "CustomModelAnimation": "Blocks/BastiGHG_Plushie/BastiGHG_Plushie_Pat.blockyanim"
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "default": "PatA",
+              "PatA": "PatB",
+              "PatB": "PatA"
+            }
+          }
+        ]
+      }
+    },
+    "HitboxType": "Plant_Tall_Small",
+    "Gathering": {
+      "Soft": {}
+    },
+    "VariantRotation": "NESW"
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock",
+        "Quantity": 8
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Workbench_Survival"
+        ]
+      }
+    ]
+  },
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Block_Secondary"
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "Group": "BastiGHG",
+    "Name": "BastiGHGPlushies",
+    "Version": "1.0.0",
+    "Description": "Adds BastiGHG plushies to the game.",
+    "Authors": [
+        {
+            "Name": "Rotstein"
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        "Hytale:EntityModule": "*"
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "com.bastighg.plushies.BastiGHGPlushies",
+    "IncludesAssetPack": true
+}
